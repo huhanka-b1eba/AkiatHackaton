@@ -1,4 +1,4 @@
-import Footer from "./Footer.jsx";
+import Footer from "./components/Footer.jsx";
 
 const Layout = ({children}) => {
     return (

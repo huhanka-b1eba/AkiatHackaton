@@ -1,0 +1,51 @@
+.arial_rounded--400 {
+    font-family: "Arial Rounded MT Bold", sans-serif;
+}
+
+.chiron--400 {
+    font-family: "Chiron GoRound TC", sans-serif;
+}
+
+.chiron--600 {
+    font-family: "Chiron GoRound TC", sans-serif;
+    font-weight: 600;
+}
+
+.btn-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.btn-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 25px;
+    background: #B3A433;
+    transform: translateY(8px);
+    z-index: 0;
+}
+
+.btn-el {
+    position: relative;
+    z-index: 1;
+    background: #F9C74F;
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding: 18px 70px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-el:hover {
+    background: #FFD65C;
+    transform: translateY(-1px);
+}
+
+.btn-el:active {
+    transform: translateY(8px);
+}
