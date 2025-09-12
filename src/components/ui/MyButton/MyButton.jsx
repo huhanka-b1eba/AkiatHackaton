@@ -1,9 +1,9 @@
 import React from 'react';
 
-const MyButton = ({children, className=""}) => {
+const MyButton = ({children, className="", ...props}) => {
     return (
         <div className={`btn-wrapper ${className}`}>
-            <button className="btn-el">{children}</button>
+            <button {...props} className="btn-el">{children}</button>
         </div>
 
     );
