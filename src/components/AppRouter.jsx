@@ -9,8 +9,6 @@ const AppRouter = () => {
     return (
         <Routes>
             {routes.map(({path, component: Component}) => {
-
-
                 return (<Route
                     key={path}
                     path={path}

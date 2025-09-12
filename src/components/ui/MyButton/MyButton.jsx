@@ -5,7 +5,6 @@ const MyButton = ({children, className="", ...props}) => {
         <div className={`btn-wrapper ${className}`}>
             <button {...props} className="btn-el">{children}</button>
         </div>
-
     );
 };
 

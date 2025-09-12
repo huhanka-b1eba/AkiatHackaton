@@ -8,6 +8,7 @@ import MyButton from "../ui/MyButton/MyButton.jsx";
 import leaves from "../../assets/decoration/leaves.png";
 import book from "../../assets/decoration/book.png";
 import tubetey from "../../assets/decoration/tubetey.png";
+import arrow from "../../assets/arrow.png";
 
 const Questions = ({interests}) => {
 
@@ -31,10 +32,11 @@ const Questions = ({interests}) => {
             <div className="max-w-[1200px] mx-auto">
                 <Link to={"/"}>
                     <button
-                        className="bg-white rounded-[25px] py-3 px-7 mb-10
-                         cursor-pointer transition-all duration-150 hover:opacity-75"
+                        className="bg-white flex items-center gap-3 rounded-[25px] py-3 px-7 mb-10
+                                       cursor-pointer transition-all duration-150 hover:opacity-75 shadow-md"
                     >
-                        Назад
+                        <img src={arrow} alt="Назад" className="w-5 h-5" />
+                        <span className="text-[18px] font-medium text-[#333]">Назад</span>
                     </button>
                 </Link>
 

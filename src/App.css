@@ -49,3 +49,22 @@
 .btn-el:active {
     transform: translateY(8px);
 }
+
+
+.animate-circle {
+    animation: circle infinite 2s linear;
+}
+
+@keyframes circle {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+.bg-echpochmak {
+     background-image: url("/Users/mac/Documents/Programming/Projects/AkiatHackaton/src/assets/loader.png");
+ }
