@@ -1,16 +1,14 @@
-import React from 'react';
+import React, {useContext} from 'react';
 import DictionaryContent from "../components/dictionary/DictionaryContent.jsx";
+import {WordsContext} from "../context/WordsContext.jsx";
 
-const words = [
-    { tt: "Төлке", ru: "Лиса" },
-    { tt: "Аю", ru: "Медведь" },
-    { tt: "Карга", ru: "Ворона" },
-    { tt: "Елга", ru: "Река" },
-    { tt: "Кеше", ru: "Человек" },
-    { tt: "Йорт", ru: "Дом" }
-];
+
 
 const Dictionary = () => {
+
+    const {words} = useContext(WordsContext);
+    console.log(words)
+
     return (
         <main className="chiron--600 min-h-screen bg-gradient-to-b from-[#90BE6D] to-[#43AA8D]">
             <DictionaryContent words={words} />

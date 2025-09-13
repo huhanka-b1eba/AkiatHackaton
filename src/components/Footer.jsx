@@ -30,16 +30,22 @@ const Footer = () => {
                     <h3 className="chiron--600 text-[18px] mb-4">Контакты</h3>
                     <ul className="space-y-3 text-sm">
                         <li className="flex items-center gap-3">
-                            <Mail size={18} className="text-[#F9C74F]" />
-                            <span>kainar@gmail.com</span>
+                            <a className="flex items-center gap-3" href="mailto:flaylay256@gmail.com">
+                                <Mail size={18} className="text-[#F9C74F]" />
+                                <span>flaylay256@gmail.com</span>
+                            </a>
                         </li>
                         <li className="flex items-center gap-3">
-                            <Phone size={18} className="text-[#F9C74F]" />
-                            <span>+7 (999) 123-45-67</span>
+                            <a className="flex items-center gap-3" href="tel:+7 (963) 907-53-41">
+                                <Phone size={18} className="text-[#F9C74F]" />
+                                <span>+7 (963) 907-53-41</span>
+                            </a>
                         </li>
-                        <li className="flex items-center gap-3">
-                            <Send size={18} className="text-[#F9C74F]" />
-                            <span>Telegram, VK, Instagram</span>
+                        <li>
+                            <a target="_blank" className="flex items-center gap-3" href="https://t.me/huhanka_b1eba">
+                                <Send size={18} className="text-[#F9C74F]" />
+                                <span>Telegram</span>
+                            </a>
                         </li>
                     </ul>
                 </div>

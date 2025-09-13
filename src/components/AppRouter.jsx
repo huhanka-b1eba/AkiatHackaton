@@ -21,7 +21,7 @@ const AppRouter = () => {
             })}
             <Route
                 path="*"
-                element={<Navigate to={"/home"} />}
+                element={<Navigate to={"/"} />}
             />
         </Routes>
     );

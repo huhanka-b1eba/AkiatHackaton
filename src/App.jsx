@@ -2,6 +2,8 @@ import './App.css'
 import {BrowserRouter} from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop.jsx";
 import AppRouter from "./components/AppRouter.jsx";
+import {WordsProvider} from "./context/WordsContext.jsx";
+import {LoadingProvider} from "./context/LoadingContext.jsx";
 
 function AppContent() {
 
@@ -19,7 +21,13 @@ function App() {
   return (
     <>
         <BrowserRouter>
-            <AppContent />
+            <WordsProvider>
+                <LoadingProvider>
+                    <AuthProvider>
+                        <AppContent />
+                    </AuthProvider>
+                </LoadingProvider>
+            </WordsProvider>
         </BrowserRouter>
     </>
   )

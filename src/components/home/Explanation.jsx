@@ -3,6 +3,7 @@ import question from '../../assets/decoration/question.png'
 import wave from "../../assets/decoration/wave.png";
 import chackchack from "../../assets/decoration/chackchack.png";
 import tubetey from "../../assets/decoration/tubetey.png";
+import expPhone from '../../assets/exp-phone.jpg';
 
 const Explanation = () => {
     const numberStyle =
@@ -47,11 +48,10 @@ const Explanation = () => {
 
                     <div className="flex justify-center relative">
                         <img className="absolute scale-35 z-40 -top-70 -rotate-6 -translate-x-8" src={tubetey} alt="Тюбетей"/>
-                        <div className="-rotate-6 transition-all duration-150 cursor-pointer hover:scale-110 w-[280px] h-[500px] bg-white rounded-[25px] shadow-2xl relative overflow-hidden">
-                            <div className="absolute top-0 left-0 w-full h-[70px] bg-[#F9C74F]"></div>
+                        <div className="-rotate-6 transition-all duration-150 cursor-pointer hover:shadow-none w-[280px] h-[500px] bg-white rounded-[25px] shadow-2xl relative overflow-hidden">
                             <div className="flex flex-col items-center justify-center h-full text-[#333] px-6">
                                 <p className="text-[18px] font-semibold text-center">
-                                    Тут будет экран с <br/>генерацией сказки 📖
+                                    <img src={expPhone} alt="Телефон"/>
                                 </p>
                             </div>
                         </div>

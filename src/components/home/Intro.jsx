@@ -8,7 +8,7 @@ import { Link } from "react-router-dom";
 
 const Intro = () => {
     return (
-        <section className="min-h-screen flex items-center justify-center px-6 py-16">
+        <section className="min-h-screen flex items-center justify-center px-6">
 
             <div className="decoration">
                 <img className="absolute top-0 right-0" src={leaves} alt="Декорация"/>
