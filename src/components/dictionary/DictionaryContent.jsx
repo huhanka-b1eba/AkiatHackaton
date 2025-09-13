@@ -6,9 +6,27 @@ import { useNavigate } from "react-router-dom";
 import arrow from "../../assets/arrow.png";
 import wave from "../../assets/decoration/wave.png";
 import sound from "../../assets/sound.png";
+import SoundService from "../api/service/SoundService.js"; // путь к твоему сервису
 
 const DictionaryContent = ({ words }) => {
     const navigate = useNavigate();
+
+    const playSound = async (word) => {
+        try {
+            const resp = await SoundService.getSound(word);
+            if (resp?.wav_base64) {
+                const audioBlob = new Blob(
+                    [Uint8Array.from(atob(resp.wav_base64), c => c.charCodeAt(0))],
+                    { type: "audio/wav" }
+                );
+                const url = URL.createObjectURL(audioBlob);
+                const audio = new Audio(url);
+                audio.play();
+            }
+        } catch (err) {
+            console.error("Ошибка воспроизведения:", err);
+        }
+    };
 
     return (
         <section className="py-15">
@@ -20,7 +38,7 @@ const DictionaryContent = ({ words }) => {
 
             <div className="max-w-[1200px] mx-auto">
                 <button
-                    onClick={() => navigate(-1)} // вернёт на предыдущую страницу (глава сказки)
+                    onClick={() => navigate(-1)}
                     className="bg-white flex items-center gap-3 rounded-[25px] py-3 px-7 mb-10
                                cursor-pointer transition-all duration-150 hover:opacity-75 shadow-md"
                 >
@@ -37,7 +55,10 @@ const DictionaryContent = ({ words }) => {
                             key={idx}
                             className="py-3 px-6 flex items-center bg-white rounded-[30px] gap-3 shadow-md hover:shadow-lg transition"
                         >
-                            <button className="w-8 h-8 flex items-center justify-center">
+                            <button
+                                className="cursor-pointer w-8 h-8 flex items-center justify-center"
+                                onClick={() => playSound(word.tt)}
+                            >
                                 <img src={sound} alt="Включить звук" className="w-full h-full" />
                             </button>
                             <span className="text-[18px]">

@@ -1,12 +1,16 @@
-import React from 'react';
+import React, {useContext} from 'react';
 import introPhoto from "../../assets/intro/intro__photo.png";
 import MyButton from "../ui/MyButton/MyButton.jsx";
 import leaves from "../../assets/decoration/leaves.png";
 import echpochmak from "../../assets/decoration/echpochmak.png";
 import wave from "../../assets/decoration/wave.png";
 import { Link } from "react-router-dom";
+import {AuthContext} from "../../context/AuthContext.jsx";
 
 const Intro = () => {
+
+    const {isAuth} = useContext(AuthContext);
+
     return (
         <section className="min-h-screen flex items-center justify-center px-6">
 
@@ -41,12 +45,13 @@ const Intro = () => {
                     </p>
 
                     <div className="flex justify-center mt-15">
-                        <Link to={"/survey"}>
+                        <Link to={isAuth ? "/survey" : "/signin"}>
                             <MyButton>
-                                    создать сказку
+                                создать сказку
                             </MyButton>
                         </Link>
                     </div>
+
                 </div>
 
             </div>

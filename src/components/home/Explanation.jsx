@@ -17,7 +17,7 @@ const Explanation = () => {
 
             <div className="decoration">
                 <img className="absolute rotate-90 scale-75 top-[50%] right-[60%]" src={wave} alt="Декорация"/>
-                <img className="absolute scale-50 top-30 right-0 z-40" src={chackchack} alt=""/>
+                <img className="absolute scale-30 top-30 right-0 z-40" src={chackchack} alt=""/>
             </div>
 
             <div className="max-w-[1100px] mx-auto">
@@ -34,21 +34,25 @@ const Explanation = () => {
                     <div className="space-y-20">
                         <div className="flex items-center hover:translate-x-2 transition-transform">
                             <span className={numberStyle}>1</span>
-                            <p className={numberTextStyle}>Пройти опрос</p>
+                            <p className={numberTextStyle}>Зарегестрироваться</p>
                         </div>
                         <div className="flex translate-x-10 items-center hover:translate-x-12 transition-transform">
                             <span className={numberStyle}>2</span>
-                            <p className={numberTextStyle}>Подождать, пока сказка загрузится</p>
+                            <p className={numberTextStyle}>Пройти анкету</p>
                         </div>
                         <div className="flex translate-x-20 items-center hover:translate-x-22 transition-transform">
                             <span className={numberStyle}>3</span>
+                            <p className={numberTextStyle}>Подождать, пока сказка загрузится</p>
+                        </div>
+                        <div className="flex translate-x-30 items-center hover:translate-x-32 transition-transform">
+                            <span className={numberStyle}>4</span>
                             <p className={numberTextStyle}>Смотреть и читать әкият</p>
                         </div>
                     </div>
 
                     <div className="flex justify-center relative">
                         <img className="absolute scale-35 z-40 -top-70 -rotate-6 -translate-x-8" src={tubetey} alt="Тюбетей"/>
-                        <div className="-rotate-6 transition-all duration-150 cursor-pointer hover:shadow-none w-[280px] h-[500px] bg-white rounded-[25px] shadow-2xl relative overflow-hidden">
+                        <div className="-rotate-6 transition-all duration-150 hover:shadow-none w-[280px] h-[500px] bg-white rounded-[25px] shadow-2xl relative overflow-hidden">
                             <div className="flex flex-col items-center justify-center h-full text-[#333] px-6">
                                 <p className="text-[18px] font-semibold text-center">
                                     <img src={expPhone} alt="Телефон"/>

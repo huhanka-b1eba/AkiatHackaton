@@ -4,6 +4,7 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 import AppRouter from "./components/AppRouter.jsx";
 import {WordsProvider} from "./context/WordsContext.jsx";
 import {LoadingProvider} from "./context/LoadingContext.jsx";
+import {AuthProvider} from "./context/AuthContext.jsx";
 
 function AppContent() {
 

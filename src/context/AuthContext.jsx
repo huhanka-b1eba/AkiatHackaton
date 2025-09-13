@@ -2,9 +2,10 @@ import React, {createContext, useState} from 'react';
 
 export const AuthContext = createContext(null);
 
-    const [isAuth, setIsAuth] = useState(false);
+export const AuthProvider = ({children}) => {
 
-const AuthProvider = () => {
+    const [isAuth, setIsAuth] = useState(true);
+
     return (
         <AuthContext.Provider value={{
             isAuth,
@@ -14,5 +15,3 @@ const AuthProvider = () => {
         </AuthContext.Provider>
     );
 };
-
-export default AuthContext;

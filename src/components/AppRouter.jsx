@@ -1,10 +1,12 @@
-import React from 'react';
+import React, {useContext} from 'react';
 import {Navigate, Route, Routes} from "react-router-dom";
 import Layout from "../Layout.jsx";
-import {routes} from "../router/routes.js";
+import {privateRoutes, publicRoutes} from "../router/routes.js";
+import {AuthContext} from "../context/AuthContext.jsx";
 
 const AppRouter = () => {
-
+    const {isAuth, setIsAuth} = useContext(AuthContext);
+    const routes = isAuth ? privateRoutes : publicRoutes;
 
     return (
         <Routes>

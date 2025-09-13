@@ -6,7 +6,13 @@ import SignIn from "../pages/SignIn.jsx";
 import SignUp from "../pages/SignUp.jsx";
 
 
-export const routes = [
+export const publicRoutes = [
+    { path: "/", component: Home },
+    { path: "/signin", component: SignIn },
+    { path: "/signup", component: SignUp },
+];
+
+export const privateRoutes = [
     { path: "/", component: Home },
     { path: "/chapter", component: Chapter },
     { path: "/survey", component: Survey },

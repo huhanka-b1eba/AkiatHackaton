@@ -129,7 +129,6 @@ const ChapterContent = () => {
         const parts = [];
         let lastIndex = 0;
 
-        // регулярка на все фразы словаря
         const regex = new RegExp(sortedKeys.join("|"), "g");
 
         text.replace(regex, (match, offset) => {
