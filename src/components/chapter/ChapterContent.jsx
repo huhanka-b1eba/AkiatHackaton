@@ -11,6 +11,7 @@ import StoryService from "../api/service/StoryService.js";
 import sound from '../../assets/sound.png';
 import WordTooltip from "./WordTooltip.jsx";
 import SoundService from "../api/service/SoundService.js";
+import arrow from "../../assets/arrow.png";
 
 
 const ChapterContent = () => {
@@ -162,7 +163,20 @@ const ChapterContent = () => {
 
     if (isLastChapter) {
         return (
-            <section className="py-20 relative text-center">
+            <section className="py-10 relative text-center">
+                <div className="max-w-[1200px] mx-auto pb-10">
+                    <Link to={"/"}>
+                        <button
+                            className="bg-white flex items-center gap-3 rounded-[25px] py-3 px-7 mb-10
+                                   cursor-pointer transition-all duration-150 hover:opacity-75 shadow-md"
+                        >
+                            <img src={arrow} alt="Назад" className="w-5 h-5" />
+                            <span className="text-[18px] font-medium text-[#333]">В главное меню</span>
+                        </button>
+                    </Link>
+                </div>
+
+
                 <div className="decoration">
                     <img className="absolute top-20 right-0 rotate-45 scale-75" src={leaves} alt="Декорация" />
                     <img className="absolute top-20 left-0 scale-50" src={echpochmak} alt="Декорация" />
@@ -218,7 +232,7 @@ const ChapterContent = () => {
                     <Link to="/">
                         <MyButton>На главную</MyButton>
                     </Link>
-                    <Link to="/dictionary">
+                    <Link to="/dictionary" state={{ fromFinishedStory: true }}>
                         <MyButton>Повторить слова</MyButton>
                     </Link>
                 </div>
@@ -229,7 +243,20 @@ const ChapterContent = () => {
     const currentChapter = story.chapters[chapterIndex];
 
     return (
-        <section className="py-20 relative">
+        <section className="py-10 relative">
+
+            <div className="max-w-[1200px] mx-auto pb-10">
+                <Link to={"/"}>
+                    <button
+                        className="bg-white flex items-center gap-3 rounded-[25px] py-3 px-7 mb-10
+                                   cursor-pointer transition-all duration-150 hover:opacity-75 shadow-md"
+                    >
+                        <img src={arrow} alt="Назад" className="w-5 h-5" />
+                        <span className="text-[18px] font-medium text-[#333]">В главное меню</span>
+                    </button>
+                </Link>
+            </div>
+
             <div className="decoration">
                 <img className="absolute top-20 right-0 rotate-45 scale-75" src={leaves} alt="Декорация" />
                 <img className="absolute top-20 left-0 scale-50" src={echpochmak} alt="Декорация" />

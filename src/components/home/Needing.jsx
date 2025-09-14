@@ -7,9 +7,6 @@ const Needing = () => {
     return (
         <section className="px-6 pt-16 pb-30 relative">
 
-            <div className="decoration">
-                <img className="absolute scale-20 -top-4 right-0" src={book} alt="Декорация"/>
-            </div>
             <div className="max-w-[900px] mx-auto text-center">
 
                 <div className="flex items-center justify-center">

@@ -4,6 +4,7 @@ import Survey from "../pages/Survey.jsx";
 import Dictionary from "../pages/Dictionary.jsx";
 import SignIn from "../pages/SignIn.jsx";
 import SignUp from "../pages/SignUp.jsx";
+import Test from "../pages/Test.jsx";
 
 
 export const publicRoutes = [
@@ -19,4 +20,5 @@ export const privateRoutes = [
     { path: "/dictionary", component: Dictionary },
     { path: "/signin", component: SignIn },
     { path: "/signup", component: SignUp },
+    { path: "/test", component: Test },
 ];

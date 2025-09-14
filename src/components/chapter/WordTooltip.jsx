@@ -21,42 +21,42 @@ const WordTooltip = ({ word, translation, onAdd, playSound }) => {
 
     return (
         <>
-      <span
-          className="cursor-pointer text-yellow-600 font-semibold"
-          onClick={() => setOpen(true)}
-      >
-        {word}
-      </span>
+            <span
+                className="cursor-pointer text-yellow-600 font-semibold hover:text-yellow-700 transition"
+                onClick={() => setOpen(true)}
+            >
+                {word}
+            </span>
 
             <AnimatePresence>
                 {open && (
                     <motion.div
-                        className="fixed inset-0 bg-black/50 flex justify-center items-center z-50"
+                        className="fixed inset-0 bg-black/50 backdrop-blur-sm flex justify-center items-center z-50"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                     >
                         <motion.div
                             ref={modalRef}
-                            className="bg-white rounded-2xl p-6 shadow-xl max-w-[500px] w-full"
-                            initial={{ scale: 0.8, opacity: 0 }}
+                            className="bg-white rounded-2xl p-6 shadow-2xl max-w-[500px] w-full"
+                            initial={{ scale: 0.9, opacity: 0 }}
                             animate={{ scale: 1, opacity: 1 }}
-                            exit={{ scale: 0.8, opacity: 0 }}
-                            transition={{ type: "spring", stiffness: 200, damping: 20 }}
+                            exit={{ scale: 0.9, opacity: 0 }}
+                            transition={{ type: "spring", stiffness: 180, damping: 22 }}
                         >
-                            <h2 className="text-xl font-bold mb-2">{word}</h2>
-                            <p className="text-gray-700 mb-4">{translation}</p>
+                            <h2 className="text-2xl font-bold mb-3 text-gray-800">{word}</h2>
+                            <p className="text-lg text-gray-600 mb-6">{translation}</p>
 
-                            <div className="flex justify-between gap-3">
+                            <div className="flex justify-end gap-3 flex-wrap">
                                 <button
                                     onClick={() => setOpen(false)}
-                                    className="px-3 py-2 rounded-lg bg-gray-200 hover:bg-gray-300 transition"
+                                    className="px-4 py-2 rounded-xl bg-gray-100 hover:bg-gray-200 transition font-medium"
                                 >
                                     Закрыть
                                 </button>
                                 <button
                                     onClick={() => playSound(word)}
-                                    className="px-3 py-2 rounded-lg bg-green-400 hover:bg-green-500 transition font-medium"
+                                    className="px-4 py-2 rounded-xl bg-green-500 hover:bg-green-600 text-white transition font-medium"
                                 >
                                     🔊 Озвучить
                                 </button>
@@ -65,9 +65,9 @@ const WordTooltip = ({ word, translation, onAdd, playSound }) => {
                                         if (onAdd) onAdd(word, translation);
                                         setOpen(false);
                                     }}
-                                    className="px-3 py-2 rounded-lg bg-yellow-400 hover:bg-yellow-500 transition font-medium"
+                                    className="px-4 py-2 rounded-xl bg-yellow-400 hover:bg-yellow-500 text-gray-800 transition font-medium"
                                 >
-                                    Добавить в словарь
+                                    ➕ В словарь
                                 </button>
                             </div>
                         </motion.div>
