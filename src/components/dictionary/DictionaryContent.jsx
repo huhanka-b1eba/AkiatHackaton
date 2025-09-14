@@ -37,7 +37,7 @@ const DictionaryContent = ({ words }) => {
         }
     };
 
-    const canTakeTest = words.length > 0 && words.length % 22 === 0;
+    const canTakeTest = words.length > 0;
 
     return (
         <section className="py-15 relative">
